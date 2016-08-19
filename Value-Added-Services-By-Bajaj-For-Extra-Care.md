@@ -1,4 +1,4 @@
-"Bajaj Allianz  health insurance company" is one of India’s most trusted and preferred insurance seller. The enterprise is a joint undertaking between Bajaj Finserv Limited and Allianz SE, two companies which have earned a stable and a high reputation in their respective fields. Bajaj is a usually recognized as a reputed brand in India, whilst Allianz SE is a globally known entity that is known for its technical know-how. In the short time that Bajaj Allianz  life insurance has been a part of the health insurance industry in India, it has earned a staunch fan following, alongside some big names in the marketplace.
+"Bajaj Allianz  health insurance company" is one of India’s most trusted and preferred insurance seller. The enterprise is a joint undertaking between Bajaj Finserv Limited and Allianz SE, two companies which have earned a stable and a high reputation in their respective fields. Bajaj is a usually recognized as a reputed brand in India, whilst Allianz SE is a globally known entity that is known for its technical know-how. In the short time that Bajaj Allianz life insurance has been a part of the health insurance industry in India, it has earned a staunch fan following, alongside some big names in the marketplace.
 Medical insurance products from Bajaj Allianz
 The organization’s medical insurance portfolio includes the following-
 1.	Health Guard Individual Policy
@@ -10,7 +10,7 @@ The organization’s medical insurance portfolio includes the following-
 7.	Silver Health Plan for Senior Citizens
 8.	Tax Gain Plan
 Value added offers by Bajaj Allianz Insurance Company
-Bajaj Allianz standard  insurance company is a non-public insurance provider in India. It offers some of the most appealing products within the health insurance segment. The deals are made sweeter with the addition of value-added offerings that provide extra benefits over and above the coverage phrases.
+[Bajaj Allianz Health Insurance Plans](https://www.policyx.com/health-insurance/bajaj-allianz-health-insurance/) company is a non-public insurance provider in India. It offers some of the most appealing products within the health insurance segment. The deals are made sweeter with the addition of value-added offerings that provide extra benefits over and above the coverage phrases.
 There is a selection of ‘Add on covers’ to be had with medical insurance products from Bajaj Allianz. These encompass special offers and discounts for people with Bajaj Allianz cards-EZEEE. With a Bajaj Allianz-issued fitness card, heavy discounts welcome you at networked fitness and health centers.
 The value added services are applicable on 4 distinct sub-classes of health care:
 1.            Healthcare and related products
